@@ -29,13 +29,15 @@ The three convolution layers find edges, then textures, then larger shapes. The 
 | Validation | 402 | 74.2% |
 | Test | 410 | 76.6% |
 
+The scores use full batches of 32 only, so 384 photos of each set.
+
 ![Accuracy by epoch](docs/accuracy.png)
 
 Validation accuracy stops improving after about five epochs.
 
 ## Run it
 
-Open [`wildfire_detection.ipynb`](wildfire_detection.ipynb) in [Kaggle](https://www.kaggle.com/code) or Google Colab and run the cells in order. The first cell downloads the dataset. In Colab, change the three dataset folders in the fourth cell to the path that the first cell prints, and use your own photo paths in the last two cells. Training took about 80 minutes without a GPU.
+Open [`wildfire_detection.ipynb`](wildfire_detection.ipynb) in [Kaggle](https://www.kaggle.com/code) or Google Colab and run the cells in order. The first cell downloads the dataset. In Colab, change the three dataset folders in the fourth cell to the path that the first cell prints, and in the last three cells. Training took about 80 minutes without a GPU.
 
 ## Limits
 
